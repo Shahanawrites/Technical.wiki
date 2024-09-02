@@ -28,7 +28,7 @@ Syntax for Creating Table
 
 ## Insert Youtube Link
 
-Syntax to insert Youtube  video
+Syntax to insert YouTube video
 
 <div align="left">
    <a href="https://www.youtube.com/watch?v=2qlcY9LkFik">
@@ -39,7 +39,7 @@ Syntax to insert Youtube  video
 
 Insert Image
 
-![Comfort zone](zone)
+![Comfort Zone](https://github.com/Shahanawrites/Technical/blob/main/zone.png)
 
 ### Heading 3
 
