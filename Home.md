@@ -37,6 +37,9 @@ Syntax to insert Youtube  video
 </div>
 
 
+Insert Image
+
+![Comfort zone](zone)
 
 ### Heading 3
 
