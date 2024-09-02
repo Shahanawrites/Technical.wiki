@@ -28,6 +28,8 @@ Syntax for Creating Table
 
 ## Insert Youtube Link
 
+Syntax to insert Youtube  video
+
 <div align="left">
    <a href="https://www.youtube.com/watch?v=2qlcY9LkFik">
    <img src="https://img.youtube.com/vi/2qlcY9LkFik/0.jpg" style="width:100%;">
