@@ -61,5 +61,9 @@ Product x provides
 
 ![ex3](https://github.com/Shahanawrites/Technical/blob/main/Git10.png)
 
+
+
 ![ex4](https://github.com/Shahanawrites/Technical/blob/main/Git11.png)
+
+
 You can use it to =...
