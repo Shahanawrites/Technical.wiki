@@ -16,6 +16,8 @@ Create a GitHub account by signing up.
 
 # Steps:
 1. Log in with your GitHub credential.
+
+
 2. After logging in, click on the Repositories tab or search for the repository where you want to add the wiki.
 3. Select the repository to open it.
 4. On the repository page, you will see various tabs like Code, Issues, Pull Requests, etc.
