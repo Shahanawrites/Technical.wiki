@@ -54,9 +54,7 @@ Product x provides
 
 ### Example
 
+![ex3](https://github.com/Shahanawrites/Technical/blob/main/Git10.png)
 
-![ex](https://github.com/Shahanawrites/Technical/blob/main/Git8.png)
-
-
-![ex 2](https://github.com/Shahanawrites/Technical/blob/main/Git9.png)
+![ex4](https://github.com/Shahanawrites/Technical/blob/main/Git11.png)
 You can use it to =...
