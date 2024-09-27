@@ -30,12 +30,14 @@ Create a GitHub account by signing up.
 ![Welcome ](https://github.com/Shahanawrites/Technical/blob/main/Git5.png)
 
 6. Click on the Create the first page button to start.
-7. A new editor will open where you can add the title of your wiki page in the Title field at the top.
+7. A new editor will open where you can add the title of your wiki page in the Title field (Home) at the top. This is the URL of the page. 
 
 ![Wiki Editor](https://github.com/Shahanawrites/Technical/blob/main/Git6.png)
 
 8. Below the title, you will see a large text box where you can write the content of your wiki.
-9. Click the Save Page button to publish your wiki page.
+9. Use Markdown to format your content. You can add headings, lists, code blocks, links, images, and more.
+10. Click the Save Page button to publish your wiki page.
+
 ![save](https://github.com/Shahanawrites/Technical/blob/main/git%207.png)
 
 
@@ -52,4 +54,9 @@ Product x provides
 
 ### Example
 
+
+![ex](https://github.com/Shahanawrites/Technical/blob/main/Git8.png)
+
+
+![ex 2](https://github.com/Shahanawrites/Technical/blob/main/Git9.png)
 You can use it to =...
