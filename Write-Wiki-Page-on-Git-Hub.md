@@ -15,7 +15,9 @@ Task
 Create a GitHub account by signing up. 
 
 # Steps:
+
 1. Log in with your GitHub credential.
+
 2. After logging in, click on the Repositories tab or search for the repository where you want to add the wiki.
 ![Repository](https://github.com/Shahanawrites/Technical/blob/main/git2.png)
 
@@ -30,12 +32,15 @@ Create a GitHub account by signing up.
 ![Welcome ](https://github.com/Shahanawrites/Technical/blob/main/Git5.png)
 
 6. Click on the Create the first page button to start.
+
 7. A new editor will open where you can add the title of your wiki page in the Title field (Home) at the top. This is the URL of the page. 
 
 ![Wiki Editor](https://github.com/Shahanawrites/Technical/blob/main/Git6.png)
 
 8. Below the title, you will see a large text box where you can write the content of your wiki.
+
 9. Use Markdown to format your content. You can add headings, lists, code blocks, links, images, and more.
+
 10. Click the Save Page button to publish your wiki page.
 
 ![save](https://github.com/Shahanawrites/Technical/blob/main/git%207.png)
